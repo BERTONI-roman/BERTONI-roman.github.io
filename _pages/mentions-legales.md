@@ -8,7 +8,7 @@ nav: false
 **Éditeur du site :** Roman Bertoni, Institut de Physique de Rennes, UMR 6251 CNRS / Université de Rennes,
 263 avenue du Général Leclerc, 35042 Rennes cedex, France.
 
-**Directeur de la publication :** Roman Bertoni. Contact : _[votre adresse e-mail]_.
+**Directeur de la publication :** Roman Bertoni. Contact : [roman.bertoni@univ-rennes.fr](mailto:roman.bertoni@univ-rennes.fr).
 
 **Hébergement :** GitHub Pages, GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.
 

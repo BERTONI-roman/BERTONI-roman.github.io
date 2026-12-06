@@ -12,7 +12,7 @@ nav_order: 4
 #### As coordinator
 
 **CRITICLAS — Ultrafast and giant photo-response of molecular conductors near critical points**<br>
-ANR (Agence Nationale de la Recherche), call CE30 _Physique de la matière condensée et de la matière diluée_, ANR-21-CE30-0011<br>
+ANR-JCJC (Agence Nationale de la Recherche, young researchers programme), call CE30 _Physique de la matière condensée et de la matière diluée_, ANR-21-CE30-0011<br>
 2021 – 2025 · €361,206 · Coordinator: Roman Bertoni (Institut de Physique de Rennes)<br>
 Ultrafast pump–probe optical spectroscopy combined with precise control of pressure and temperature, to study the
 photo-response of molecular conductors close to critical points of their phase diagram.
@@ -29,20 +29,24 @@ towards ultrafast control of phase-change materials.
 
 <!-- Add other projects you coordinate locally in the same format. -->
 
+#### Other funding
+
+- **IUF junior chair** (2025 – 2030): €75k
+- **ERC Boost'Grant**, Région Bretagne: €16k
+- **CNRS grant** (AES CNRS, INP): €25k for an infrared detection scheme
+- **Local equipment funding** (Défi Université de Rennes): 2 × €10k
+- Contributing member of 6 additional ANR projects in the Materials & Light team (€1.3M in total for the team) since 2016
+
 ## Beamtime
 
 Experiments at large-scale facilities are allocated through competitive proposals.
 
-<!-- Example:
-- **European XFEL / SwissFEL / LCLS / SACLA**, proposal XXXX, 20XX: time-resolved X-ray diffraction of ...
-- **ESRF**, beamline ID09, proposal HC-XXXX, 20XX: ...
--->
+- **X-ray free-electron lasers:** LCLS (2012), SACLA (2022)
+- **Synchrotrons:** 8 beamtimes at APS and ESRF
+- **Central Laser Facility, Rutherford Appleton Laboratory (UK):** 2 experiments as principal investigator at the ARTEMIS end station (2015, 2017), time-resolved photoemission
+- Member of the ESRF Beamtime Allocation Panel C09 since 2025
 
 ## Awards and distinctions
 
-- **Member of the [Institut Universitaire de France](https://www.iufrance.fr/)** (IUF)
-  <!-- add the year and the chair, e.g. "2024 – 2029: Junior member, chaire fondamentale" -->
-
-<!-- Other distinctions, e.g.:
-- **20XX**: Prize name, awarding body
--->
+- **2025 – 2030:** Junior member of the [Institut Universitaire de France](https://www.iufrance.fr/les-membres-de-liuf/membre/2957-romanbertoni.html) (IUF), chair for fundamental research
+- **2014 – 2016:** Alexander von Humboldt postdoctoral fellowship
