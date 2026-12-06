@@ -93,29 +93,3 @@
   padding-left: 18px;
   margin-bottom: 0;
 }
-
-// ---------------------------------------------------------------------------
-// Site font: Palatino Linotype (added for this site).
-// This file overrides the theme's _sass/_teachings.scss (al_folio_core 1.0.15);
-// everything above this block is the theme's original content.
-// ---------------------------------------------------------------------------
-html body {
-  font-family: "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", "TeX Gyre Pagella", Georgia, serif;
-  font-weight: 400;
-}
-
-html body h1,
-html body h2,
-html body h3,
-html body h4,
-html body h5,
-html body h6,
-html body .navbar,
-html body .post-title,
-html body .post-description,
-html body .publications,
-html body .btn,
-html body input,
-html body button {
-  font-family: inherit;
-}
