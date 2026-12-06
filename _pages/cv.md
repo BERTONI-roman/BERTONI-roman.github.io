@@ -58,9 +58,9 @@ theirs at the Institut de Physique de Rennes.
 
 ### Former PhD students
 
-#### Giovanni Azzolina
+#### Giovanni Azzolina (2017 – 2021)
 
-<!-- Add details, e.g.: PhD defended in 20XX, Université de Rennes. Thesis: "...". Co-supervised with ... -->
+<!-- Optional: add the thesis title and co-supervisors here. -->
 
 Joint publications:
 
@@ -68,9 +68,9 @@ Joint publications:
 {% bibliography --group_by none -q @*[author~=Azzolina]* %}
 </div>
 
-#### Thomas Gauthier
+#### Thomas Gauthier (2022 – 2025)
 
-<!-- Add details, e.g.: PhD defended in 20XX, Université de Rennes. Thesis: "...". Co-supervised with ... -->
+<!-- Optional: add the thesis title and co-supervisors here. -->
 
 Joint publications:
 

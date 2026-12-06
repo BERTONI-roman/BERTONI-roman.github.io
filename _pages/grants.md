@@ -37,15 +37,6 @@ towards ultrafast control of phase-change materials.
 - **Local equipment funding** (Défi Université de Rennes): 2 × €10k
 - Contributing member of 6 additional ANR projects in the Materials & Light team (€1.3M in total for the team) since 2016
 
-## Beamtime
-
-Experiments at large-scale facilities are allocated through competitive proposals.
-
-- **X-ray free-electron lasers:** LCLS (2012), SACLA (2022)
-- **Synchrotrons:** 8 beamtimes at APS and ESRF
-- **Central Laser Facility, Rutherford Appleton Laboratory (UK):** 2 experiments as principal investigator at the ARTEMIS end station (2015, 2017), time-resolved photoemission
-- Member of the ESRF Beamtime Allocation Panel C09 since 2025
-
 ## Awards and distinctions
 
 - **2025 – 2030:** Junior member of the [Institut Universitaire de France](https://www.iufrance.fr/les-membres-de-liuf/membre/2957-romanbertoni.html) (IUF), chair for fundamental research
