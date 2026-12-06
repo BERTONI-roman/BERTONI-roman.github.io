@@ -1,0 +1,22 @@
+# Optional: colour and link for each journal abbreviation (the "abbr" field in papers.bib)
+"PRL":
+  url: https://journals.aps.org/prl/
+  color: "#2c5d8f"
+"PRB":
+  url: https://journals.aps.org/prb/
+  color: "#2c5d8f"
+"PRX":
+  url: https://journals.aps.org/prx/
+  color: "#2c5d8f"
+"PRR":
+  url: https://journals.aps.org/prresearch/
+  color: "#2c5d8f"
+"Nat. Mater.":
+  url: https://www.nature.com/nmat/
+  color: "#b5302a"
+"Nat. Commun.":
+  url: https://www.nature.com/ncomms/
+  color: "#b5302a"
+"Commun. Phys.":
+  url: https://www.nature.com/commsphys/
+  color: "#b5302a"

@@ -1,0 +1,11 @@
+# Links shown on the home page (in this order).
+# Fill in the commented lines and remove the leading "# " to activate them.
+orcid_id: 0000-0003-3459-7127
+scholar_userid: u0_HH3cAAAAJ
+# hal_id: roman-bertoni # your idHAL (the part after cv.hal.science/)
+# email: roman.bertoni@univ-rennes.fr # your work email
+# work_url: https://ipr.univ-rennes.fr/ # your page on the lab website
+# research_gate_profile: Roman-Bertoni
+# linkedin_username: XXXX
+# cv_pdf: /assets/pdf/CV_Roman_Bertoni.pdf # put your CV PDF in assets/pdf/
+rss_icon: false
