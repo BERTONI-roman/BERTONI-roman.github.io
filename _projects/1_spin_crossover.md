@@ -24,7 +24,7 @@ only 170 ± 20 fs after light absorption (Figure 1). This is similar to the time
 molecules in solution: the crystal does not slow down the molecular switching.
 
 <div class="row mt-3 justify-content-center">
-  <div class="mt-3 mt-md-0" style="width: 38%; min-width: 260px; margin: 0 auto;">
+  <div class="mt-3 mt-md-0" style="width: 57%; min-width: 300px; margin: 0 auto;">
     {% include figure.liquid loading="eager" path="assets/img/research/acr2015_fig5.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Time-resolved X-ray absorption change at 7125 and 7148 eV after excitation" %}
   </div>
 </div>
@@ -39,7 +39,7 @@ octahedron. The short-lived signal at 850 and 900 nm comes from the initially ex
 which decays in less than 50 fs. The traces also oscillate: these are the vibrations of the molecules as they switch.
 
 <div class="row mt-3 justify-content-center">
-  <div class="mt-3 mt-md-0" style="width: 29%; min-width: 220px; margin: 0 auto;">
+  <div class="mt-3 mt-md-0" style="width: 44%; min-width: 260px; margin: 0 auto;">
     {% include figure.liquid path="assets/img/research/acr2015_fig6.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Time-resolved optical transmission and reflectivity traces at 760, 900, 550 and 850 nm" %}
   </div>
 </div>
@@ -55,8 +55,8 @@ mode (85 cm⁻¹) that distorts the N–Fe–N angles. It appears only after abo
 structure therefore settles in two steps, first breathing and then bending, through a coherent transfer of vibrational
 energy {% cite cammarata2014sequential bertoni2015accounts %}.
 
-<div class="row mt-3">
-  <div class="col-sm mt-3 mt-md-0">
+<div class="row mt-3 justify-content-center">
+  <div class="mt-3 mt-md-0" style="width: 67%; min-width: 300px; margin: 0 auto;">
     {% include figure.liquid path="assets/img/research/acr2015_fig9.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Schematic of the photoswitching pathway along the breathing and bending coordinates" %}
   </div>
 </div>
@@ -82,8 +82,8 @@ expand that fast. Its volume grows later, on the acoustic time scale, as strain 
 300 ps in nanocrystals, 1 ns in microcrystals and 20 ns in a single crystal (Figure 4). The time scale shrinks with the
 size of the crystal.
 
-<div class="row mt-3">
-  <div class="col-sm mt-3 mt-md-0">
+<div class="row mt-3 justify-content-center">
+  <div class="mt-3 mt-md-0" style="width: 67%; min-width: 300px; margin: 0 auto;">
     {% include figure.liquid path="assets/img/research/nmat4606_fig1.png" class="img-fluid rounded z-depth-1" zoomable=true alt="High-spin fraction versus time after laser excitation for nanocrystals, microcrystals and a single crystal" %}
   </div>
 </div>
@@ -101,8 +101,8 @@ up to a factor of five during this elastic step, so more than five molecules swi
 happens four orders of magnitude faster than thermal effects. The mechanism should apply to many materials whose volume
 changes at a phase transition {% cite bertoni2016elastically %}.
 
-<div class="row mt-3">
-  <div class="col-sm mt-3 mt-md-0">
+<div class="row mt-3 justify-content-center">
+  <div class="mt-3 mt-md-0" style="width: 67%; min-width: 300px; margin: 0 auto;">
     {% include figure.liquid path="assets/img/research/nmat4606_fig4.jpg" class="img-fluid rounded z-depth-1" zoomable=true alt="Schematic of the pushing and pulling lattice mechanism at low and high excitation" %}
   </div>
 </div>
