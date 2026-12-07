@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Assistant Professor · <a href='https://ipr.univ-rennes.fr/'>Institut de Physique de Rennes</a> (CNRS / Université de Rennes) · Junior member of the <a href='https://www.iufrance.fr/les-membres-de-liuf/membre/2957-romanbertoni.html'>Institut Universitaire de France</a>
+subtitle: Assistant Professor · <a href='https://ipr.univ-rennes.fr/'>Institut de Physique de Rennes</a> (CNRS / Université de Rennes)<br>Junior member of the <a href='https://www.iufrance.fr/les-membres-de-liuf/membre/2957-romanbertoni.html'>Institut Universitaire de France</a>
 
 profile:
   align: right

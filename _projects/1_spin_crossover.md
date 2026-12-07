@@ -24,7 +24,7 @@ only 170 ± 20 fs after light absorption (Figure 1). This is similar to the time
 molecules in solution: the crystal does not slow down the molecular switching.
 
 <div class="row mt-3 justify-content-center">
-  <div class="col-md-9 mt-3 mt-md-0">
+  <div class="mt-3 mt-md-0" style="width: 38%; min-width: 260px; margin: 0 auto;">
     {% include figure.liquid loading="eager" path="assets/img/research/acr2015_fig5.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Time-resolved X-ray absorption change at 7125 and 7148 eV after excitation" %}
   </div>
 </div>
@@ -39,7 +39,7 @@ octahedron. The short-lived signal at 850 and 900 nm comes from the initially ex
 which decays in less than 50 fs. The traces also oscillate: these are the vibrations of the molecules as they switch.
 
 <div class="row mt-3 justify-content-center">
-  <div class="col-md-7 mt-3 mt-md-0">
+  <div class="mt-3 mt-md-0" style="width: 29%; min-width: 220px; margin: 0 auto;">
     {% include figure.liquid path="assets/img/research/acr2015_fig6.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Time-resolved optical transmission and reflectivity traces at 760, 900, 550 and 850 nm" %}
   </div>
 </div>
