@@ -93,3 +93,22 @@
   padding-left: 18px;
   margin-bottom: 0;
 }
+
+// ---------------------------------------------------------------------------
+// Justified body text (added for this site).
+// This file overrides the theme's _sass/_teachings.scss (al_folio_core 1.0.15);
+// everything above this block is the theme's original content.
+// Only paragraphs, list items and figure captions in the page body are
+// justified; menus, headings and publication lists keep their normal alignment.
+// ---------------------------------------------------------------------------
+.post article > p,
+.post article > ul > li,
+.post article > ol > li,
+.post article > .clearfix > p,
+.post article > .clearfix > ul > li,
+.post article > .clearfix > ol > li,
+.post article .caption {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
