@@ -38,7 +38,7 @@ directly, which is the starting point of our new THz research direction, support
   375 kV/cm.
 </div>
 
-## First results: THz-driven birefringence in SrTiO₃
+## Example: THz-driven birefringence in SrTiO₃
 
 We use these intense THz pulses to perturb materials and follow their response with time-resolved optical probes.
 Figure 2 shows a first example in a SrTiO₃ thin film.
