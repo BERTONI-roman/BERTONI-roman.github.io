@@ -64,8 +64,42 @@ We used it to show the sequence of molecular breathing and bending during spin-c
 transient photoinduced charge transfer in Prussian blue analogues.
 {% cite cammarata2014sequential bertoni2015accounts zerdane2017prussian %}
 
+### Example: watching an electron jump between two metals
+
+In the Prussian blue analogue CsCoFe, light can move an electron from an iron ion to a cobalt ion:
+Co<sup>III</sup>(low spin)–Fe<sup>II</sup> becomes Co<sup>II</sup>(high spin)–Fe<sup>III</sup>. Because XANES looks at one
+element at a time, we could follow both ends of this charge transfer separately, by tuning the X-rays to the Co K-edge
+and then to the Fe K-edge {% cite zerdane2017prussian %}. The experiment was done at the ESRF beamline ID09 on 15 nm
+nanocrystals dispersed in water and flowing through a capillary. They were excited at room temperature by a 650 nm
+laser pulse and probed by 70 ps X-ray pulses, measuring the X-ray fluorescence.
+
+Only about one metal site in a hundred is excited, so the spectra with and without laser look almost the same
+(Figure 2a, black and red curves). Their difference shows the signal clearly. At the Co edge, the absorption increases
+just below the edge and decreases just above it: the edge moves to lower energy, as expected when Co is reduced from
+Co<sup>III</sup> to Co<sup>II</sup>. At the Fe edge, the change has the opposite sign: the edge moves to higher energy, as
+expected when Fe is oxidized from Fe<sup>II</sup> to Fe<sup>III</sup>. These two opposite shifts are the fingerprint of the
+electron transfer. The weaker oscillations above the Co edge come from the longer Co–N bonds of high-spin Co<sup>II</sup>.
+
+Setting the X-ray energy at the largest changes and scanning the pump–probe delay (Figure 2b) shows that both edges
+change together, within the 100 ps time resolution. The charge-transfer state then lives for more than a nanosecond;
+complementary optical measurements in our laboratory show that it relaxes within a few microseconds.
+
+<div class="row justify-content-center mt-3">
+  <div class="col-sm mt-3 mt-md-0" style="max-width: 70%; min-width: 300px; margin: 0 auto;">
+    {% include figure.liquid path="assets/img/research/ejic2018_fig3_fig4.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Time-resolved XANES of CsCoFe nanocrystals at the Co and Fe K-edges, with difference spectra and time scans" %}
+  </div>
+</div>
+<div class="caption">
+  Figure 2. Time-resolved XANES on CsCoFe nanocrystals. (a) Spectra at the Co and Fe K-edges without laser (black) and
+  500 ps after excitation (red), with the difference spectra below. (b) Time scans of the absorption change at
+  energies just below and above each edge (7725 and 7730 eV for Co, 7126 and 7129 eV for Fe). From ref. (b).
+</div>
+
 <p class="text-muted" style="font-size: 0.85rem">
   Figure credits: (a) C. Mariette <em>et al.</em>, <em>Nat. Commun.</em> <strong>12</strong>, 1239 (2021), Figure 2,
   reproduced under a <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence (margins trimmed).
-  <a href="https://doi.org/10.1038/s41467-021-21316-y">doi:10.1038/s41467-021-21316-y</a>
+  <a href="https://doi.org/10.1038/s41467-021-21316-y">doi:10.1038/s41467-021-21316-y</a><br>
+  (b) S. Zerdane <em>et al.</em>, <em>Eur. J. Inorg. Chem.</em> <strong>2018</strong>, 272–277, Figures 3 and 4, shown
+  side by side. © 2018 Wiley-VCH Verlag GmbH &amp; Co. KGaA, Weinheim.
+  <a href="https://doi.org/10.1002/ejic.201700657">doi:10.1002/ejic.201700657</a>
 </p>
