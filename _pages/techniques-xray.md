@@ -74,25 +74,25 @@ nanocrystals dispersed in water and flowing through a capillary. They were excit
 laser pulse and probed by 70 ps X-ray pulses, measuring the X-ray fluorescence.
 
 Only about one metal site in a hundred is excited, so the spectra with and without laser look almost the same
-(Figure 2a, black and red curves). Their difference shows the signal clearly. At the Co edge, the absorption increases
+(Figure 2, left and centre, black and red curves). Their difference shows the signal clearly. At the Co edge, the absorption increases
 just below the edge and decreases just above it: the edge moves to lower energy, as expected when Co is reduced from
 Co<sup>III</sup> to Co<sup>II</sup>. At the Fe edge, the change has the opposite sign: the edge moves to higher energy, as
 expected when Fe is oxidized from Fe<sup>II</sup> to Fe<sup>III</sup>. These two opposite shifts are the fingerprint of the
 electron transfer. The weaker oscillations above the Co edge come from the longer Co–N bonds of high-spin Co<sup>II</sup>.
 
-Setting the X-ray energy at the largest changes and scanning the pump–probe delay (Figure 2b) shows that both edges
+Setting the X-ray energy at the largest changes and scanning the pump–probe delay (Figure 2, right) shows that both edges
 change together, within the 100 ps time resolution. The charge-transfer state then lives for more than a nanosecond;
 complementary optical measurements in our laboratory show that it relaxes within a few microseconds.
 
 <div class="row justify-content-center mt-3">
-  <div class="col-sm mt-3 mt-md-0" style="max-width: 70%; min-width: 300px; margin: 0 auto;">
+  <div class="col-sm mt-3 mt-md-0" style="max-width: 100%; min-width: 300px; margin: 0 auto;">
     {% include figure.liquid path="assets/img/research/ejic2018_fig3_fig4.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Time-resolved XANES of CsCoFe nanocrystals at the Co and Fe K-edges, with difference spectra and time scans" %}
   </div>
 </div>
 <div class="caption">
-  Figure 2. Time-resolved XANES on CsCoFe nanocrystals. (a) Spectra at the Co and Fe K-edges without laser (black) and
-  500 ps after excitation (red), with the difference spectra below. (b) Time scans of the absorption change at
-  energies just below and above each edge (7725 and 7730 eV for Co, 7126 and 7129 eV for Fe). From ref. (b).
+  Figure 2. Time-resolved XANES on CsCoFe nanocrystals. Left and centre: spectra at the Co and Fe K-edges without laser
+  (black) and 500 ps after excitation (red), with the difference spectra below. Right: time scans of the absorption
+  change at energies just below and above each edge (7725 and 7730 eV for Co, 7126 and 7129 eV for Fe). From ref. (b).
 </div>
 
 <p class="text-muted" style="font-size: 0.85rem">
